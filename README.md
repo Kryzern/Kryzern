@@ -33,13 +33,29 @@ Right now that's a small suite named after Norse mythology. Every app is free an
 
 The other half of what I do: making big local models run fast on the GPUs people actually have.
 
-<a href="https://github.com/Kryzern/ember-engine"><img src="https://raw.githubusercontent.com/Kryzern/ember-engine/main/banner.png" width="420" alt="Ember"></a>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**[Ember Engine](https://github.com/Kryzern/ember-engine)**, my own CUDA inference engine for Windows, which is built to run large models on a single 16 GB card. It runs my custom **[Ember-4-35B-A3B](https://huggingface.co/Kryzern/Ember-4-35B-A3B)** quant of Qwen4 35B at around 300 tok/s with up to 128K context, and **[Ember-2-Mini](https://huggingface.co/Kryzern/Ember-2-Mini-GGUF)** at 197 tok/s (2.9x llama.cpp). 
+<a href="https://github.com/Kryzern/ember-engine"><img src="https://raw.githubusercontent.com/Kryzern/ember-engine/main/bench_speed.png" alt="Ember Engine benchmarks"></a>
+
+**[Ember Engine](https://github.com/Kryzern/ember-engine)**, my own CUDA inference engine for Windows, built to run large models on a single 16 GB card. Custom MoE kernels, speculative decoding and native vision, all in one exe with no extra DLLs.
 
 <a href="https://github.com/Kryzern/ember-engine/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Kryzern/ember-engine?style=flat-square&color=8b93a7"></a>
 <a href="https://github.com/Kryzern/ember-engine/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Kryzern/ember-engine?style=flat-square&color=8b93a7"></a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://huggingface.co/Kryzern"><img src="https://raw.githubusercontent.com/Kryzern/ember-engine/main/banner.png" alt="Ember"></a>
+
+**[Ember models](https://huggingface.co/Kryzern)**, my quants that it runs. **[Ember-4-35B-A3B](https://huggingface.co/Kryzern/Ember-4-35B-A3B)** (Qwen4 35B) does around 300 tok/s with up to 128K context, and **[Ember-2-Mini](https://huggingface.co/Kryzern/Ember-2-Mini-GGUF)** does 197 tok/s, 2.9x llama.cpp on the same file.
+
 <a href="https://huggingface.co/Kryzern"><img alt="Hugging Face" src="https://img.shields.io/badge/models-Hugging%20Face-8b93a7?style=flat-square"></a>
+
+</td>
+</tr>
+</table>
 
 Also around here: **[vizics](https://github.com/Kryzern/vizics)**, a Spotify music visualizer with live lyrics and WebGL glow ([try it](https://vizics.vercel.app)).
 
