@@ -8,7 +8,7 @@ Right now that's a small suite named after Norse mythology. Every app is free an
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Kryzern/Heimdall"><img src="https://raw.githubusercontent.com/Kryzern/Heimdall/main/docs/glass.png" alt="Heimdall"></a>
+<a href="https://github.com/Kryzern/Heimdall"><img src="https://raw.githubusercontent.com/Kryzern/Heimdall/main/docs/heimdall.png" alt="Heimdall searching for chr"></a>
 
 **[Heimdall](https://github.com/Kryzern/Heimdall)**, the launcher. Press the hotkey of your choice, type a few letters, and it finds any app, file or setting on your PC in milliseconds, all with its OWN NTFS indexer.
 
