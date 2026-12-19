@@ -35,7 +35,7 @@ The other half of what I do: making big local models run fast on the GPUs people
 
 <a href="https://github.com/Kryzern/ember-engine"><img src="https://raw.githubusercontent.com/Kryzern/ember-engine/main/banner.png" width="420" alt="Ember"></a>
 
-**[Ember Engine](https://github.com/Kryzern/ember-engine)**, my own CUDA inference engine for Windows, built to run large models on a single 16 GB card. It runs my **[Ember-4-35B-A3B](https://huggingface.co/Kryzern/Ember-4-35B-A3B)** quant of Qwen4 35B at around 300 tok/s with up to 128K context, and **[Ember-2-Mini](https://huggingface.co/Kryzern/Ember-2-Mini-GGUF)** at 197 tok/s, 2.9x llama.cpp on the same file. Custom MoE kernels, speculative decoding and native vision, all in one exe with no extra DLLs.
+**[Ember Engine](https://github.com/Kryzern/ember-engine)**, my own CUDA inference engine for Windows, which is built to run large models on a single 16 GB card. It runs my custom **[Ember-4-35B-A3B](https://huggingface.co/Kryzern/Ember-4-35B-A3B)** quant of Qwen4 35B at around 300 tok/s with up to 128K context, and **[Ember-2-Mini](https://huggingface.co/Kryzern/Ember-2-Mini-GGUF)** at 197 tok/s (2.9x llama.cpp). 
 
 <a href="https://github.com/Kryzern/ember-engine/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Kryzern/ember-engine?style=flat-square&color=8b93a7"></a>
 <a href="https://github.com/Kryzern/ember-engine/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Kryzern/ember-engine?style=flat-square&color=8b93a7"></a>
@@ -43,6 +43,6 @@ The other half of what I do: making big local models run fast on the GPUs people
 
 Also around here: **[vizics](https://github.com/Kryzern/vizics)**, a Spotify music visualizer with live lyrics and WebGL glow ([try it](https://vizics.vercel.app)).
 
-Thank you to everyone who's tried Heimdall, filed issues and left kind words, it means a lot. If something breaks or you have an idea, open an issue, I read all of them :)
+Thank you to everyone who's tried Heimdall, or any of my other repos, filed issues and left kind words, it means a lot. If something breaks or you have an idea, open an issue, I read all of them :)
 
-[X](https://x.com/ethanddsouza)
+You can find the most up to date info on what I'm doing on my [X](https://x.com/ethanddsouza). If anyone wants to reach out, shoot me a DM!
